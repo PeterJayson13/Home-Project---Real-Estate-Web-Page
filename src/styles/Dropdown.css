@@ -1,0 +1,32 @@
+.dropdown-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%; 
+    margin-bottom: 15px;
+}
+
+.dropdown-label {
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #495057;
+}
+
+.dropdown-select {
+    padding: 8px 10px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: white;
+    height: 40px;
+    font-size: 16px;
+    appearance: none; 
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%236c757d'%3e%3cpath d='M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 10px;
+}
+
+.text-input-override::placeholder {
+    color: #a0a0a0; 
+    opacity: 1; 
+}

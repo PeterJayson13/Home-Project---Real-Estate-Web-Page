@@ -1,0 +1,63 @@
+.hero {
+  background-image: url("/Hero-logo.jpg");
+  background-size: cover;
+  background-position: center 65%;
+  background-repeat: no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  font-family: "Lora", serif;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 30px;
+}
+
+.hero h3 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-bottom: 0; 
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.hero h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  font-style: normal;
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 0; 
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.hero-button {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Lora", serif;
+  font-weight: 500;
+}
+
+.hero-button:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
